@@ -1,6 +1,6 @@
 cask "token-lens" do
     version "0.2.0"
-    sha256 "2871669195658dbad5805674bf55a95cc0c01119b85055e2bf030a82ba871b0a"
+    sha256 "b52e120996ea0aff9d04b65fe7196d5bcffae84e666ee83cf7fd63557cf1c1ba"
   
     url "https://github.com/return764/token-lens/releases/download/v#{version}/TokenLens-#{version}.dmg"
     name "TokenLens"
